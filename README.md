@@ -49,7 +49,7 @@ This operating perspective helps me evaluate transformation initiatives through 
 Led a home-care business serving clients and families in a workforce-intensive healthcare services environment.
 
 **Documented operating scale:**
-- Approximately **$1 million in annual revenue**
+- **Seven-figure annual revenue**, with a loss-making franchise turned profitable and sold in July 2023
 - More than **1,500 caregivers cumulatively over eight years**
 - Leadership responsibilities spanning staffing coordination, service delivery, business operations, financial accountability, and client relationships
 
@@ -64,7 +64,7 @@ I understand that staffing is more than a scheduling exercise. It connects workf
 Led enterprise technology program delivery in a complex financial-services technology environment.
 
 **Documented leadership scope:**
-- Coordinated approximately **50 onshore and offshore technology professionals**
+- Led **30+ onshore and offshore technology professionals**
 - Worked across program planning, business requirements, stakeholder coordination, governance, and delivery execution
 - Supported alignment between business objectives, technology workstreams, and implementation priorities
 
