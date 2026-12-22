@@ -4,5 +4,6 @@ Articles by BK Muvvala on running, fixing and improving organizations, including
 
 | Date | Article |
 |---|---|
+| December 22, 2026 | [The VA is raising home care rates on January 1. Check your contract before you spend it.](2026-12-22-va-home-care-rates-2027.md) · [on the website](https://bkexecutiveadvisory.com/va-home-care-rates-2027) |
 | December 21, 2026 | [Over a Billion Minds, Too Few Hands: The Mental Health Gap From the World to Tennessee, and How Leaders Can Close It](2026-12-21-mental-health-gap.md) · [on the website](https://bkexecutiveadvisory.com/mental-health-gap) |
 | December 21, 2026 | [California's home care money got frozen. How long could you make payroll?](2026-12-21-california-home-care-medicaid-freeze.md) · [on the website](https://bkexecutiveadvisory.com/california-home-care-medicaid-freeze) |
