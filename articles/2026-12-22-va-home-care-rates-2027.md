@@ -64,13 +64,25 @@ At the agency I ran until 2023, we billed the VA, Medicare, Medicaid and TennCar
 
 **A better VA rate is worth having. Confirm it applies to you, bill it correctly, and share some of it with the people doing the visits.**
 
-## Where I can help
+## Who I am, and what you get back
+
+I'm BK Muvvala. I bought a home care agency that was losing money, made it profitable, and sold it for more than I paid. Along the way I recruited and managed more than 1,500 caregivers. Today I run Serene Care of Middle Tennessee.
+
+My company, BK Executive Advisory, helps owners fix operations, get paid on time, stay ready for audits and prepare for a sale. You work with me directly.
+
+**What my experience saves you.** I've made payroll, chased unpaid claims and sat across from a buyer. I can help you decide what to fix first and what to leave alone.
+
+With VA rates, I can help in three ways:
 
 - **A payer and rate check.** I go through what each payer should be paying you, what you bill and what you collect, and show you where the gaps are.
 - **Caregiver pay and scheduling.** I help you work out what a rate increase can support in wages without hurting your margin.
 - **Ongoing support.** I also work as a part-time operations leader for agencies.
 
-It starts with a free, confidential 30-minute call. I'm glad to [sign an NDA](https://bkexecutiveadvisory.com/healthcare-home-care-operations#confidentiality) before you share financials, contracts or client details. [Schedule a complimentary consultation](https://bkexecutiveadvisory.com/contact), or see [how I work with home care agencies](https://bkexecutiveadvisory.com/healthcare-home-care-operations).
+**How you get your money back.** Before any work starts, we pick two or three numbers, such as days to collect, caregiver turnover or margin. We write down where they stand today and check them every month. If they aren't moving, you can stop with 30 days' notice.
+
+Here is a made-up example. An agency provides 800 hours of care a month to veterans. If its agreement should be paying $5 an hour more and nobody has noticed, that is $4,000 a month, which is what my part-time support starts at. Anything beyond that is your return. I can't promise a result, but I can promise we'll measure it.
+
+The first 30-minute call is free and confidential. You'll leave with one step you can take that week, whether you hire me or not. I'm glad to [sign an NDA](https://bkexecutiveadvisory.com/healthcare-home-care-operations#confidentiality) before you share financials, contracts or client details. [Schedule a complimentary consultation](https://bkexecutiveadvisory.com/contact), or see [how I work with home care agencies](https://bkexecutiveadvisory.com/healthcare-home-care-operations).
 
 *This article is my own view, based on published information. I'm not affiliated with the U.S. Department of Veterans Affairs, HCAOA, Griswold, TriWest or Optum. It is not legal or billing advice, so check your own agreement.*
 
