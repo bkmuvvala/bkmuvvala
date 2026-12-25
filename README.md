@@ -210,6 +210,12 @@ These resources will be identified as original frameworks, illustrative examples
 
 ---
 
+## Recent Training
+
+- **Psychological First Aid (PFA) Online**, National Child Traumatic Stress Network (NCTSN), completed December 2026 (5 CE contact hours)
+
+---
+
 ## Leadership Beyond Business
 
 I believe leadership is demonstrated not only through professional responsibility, but also through service to the community.
