@@ -4,6 +4,7 @@ Articles by BK Muvvala on running, fixing and improving organizations, including
 
 | Date | Article |
 |---|---|
+| December 28, 2026 | [Starting in January, Medicare can take back money it already paid you. Is your paperwork ready?](2026-12-28-medicare-revocations-paperwork.md) · [on the website](https://bkexecutiveadvisory.com/medicare-revocations-paperwork) |
 | December 27, 2026 | [Stop, hold or go: $531 million later, six public programs faced the same call](2026-12-27-stop-hold-or-go.md) · [on the website](https://bkexecutiveadvisory.com/stop-hold-or-go) |
 | December 27, 2026 | [778,299 calls, 39 cents on the dollar: inside rural America's care crisis, and the fixes that are working](2026-12-27-rural-health-care-crisis.md) · [on the website](https://bkexecutiveadvisory.com/rural-health-care-crisis) |
 | December 25, 2026 | [A software outage paused mental health care. Is your recovery plan tested?](2026-12-25-advancedmd-outage-behavioral-health.md) · [on the website](https://bkexecutiveadvisory.com/advancedmd-outage-behavioral-health) |
