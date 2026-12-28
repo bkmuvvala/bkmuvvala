@@ -1,6 +1,6 @@
 # Bhavani Kumar Muvvala (BK)
 
-### Executive Leadership | Healthcare Operations | Enterprise Transformation | Technology Strategy
+### Healthcare Operations & IT Program Leader | Home Care, HCBS/LTSS | ITIL | AI-Assisted Business Analysis
 
 **Strategy · Leadership · Operations · Transformation**
 
@@ -162,6 +162,8 @@ My experience across healthcare business operations and enterprise technology gi
 Areas of professional interest include:
 
 - Healthcare service operations and workforce transformation
+- Home care, home and community-based services (HCBS), and long-term services and supports (LTSS)
+- Medicaid and TennCare CHOICES provider operations
 - Capacity planning and operational performance
 - Technology-enabled process improvement
 - Enterprise operational excellence
@@ -176,7 +178,7 @@ I am particularly interested in opportunities where operational leadership and t
 
 ## Executive Advisory | BK Executive Advisory
 
-**Founder & Principal Consultant**
+**Principal Consultant**
 
 **Strategy · Leadership · Operations · Transformation**
 
@@ -198,15 +200,18 @@ Through BK Executive Advisory, I focus on helping organizations examine business
 
 This GitHub profile serves as a public professional knowledge portfolio.
 
-Planned original, nonconfidential resources include:
+Published articles:
 
-1. **Healthcare Operations Transformation Frameworks** — operating-model analysis, workforce considerations, service performance, and governance.
-2. **Enterprise Program Governance** — executive scorecards, risk and dependency registers, decision frameworks, and delivery templates.
-3. **AI-Assisted Business Analysis** — requirements structures, traceability approaches, human-validation checklists, and workflow analysis.
-4. **Operational Performance Management** — KPI frameworks, management reporting concepts, and improvement prioritization.
-5. **Business & Technology Alignment** — examples illustrating how business objectives can be translated into structured requirements and delivery plans.
+- [Starting in January, Medicare can take back money it already paid you. Is your paperwork ready?](https://bkexecutiveadvisory.com/medicare-revocations-paperwork)
+- [Stop, hold or go: $531 million later, six public programs faced the same call](https://bkexecutiveadvisory.com/stop-hold-or-go)
+- [778,299 calls, 39 cents on the dollar: inside rural America's care crisis, and the fixes that are working](https://bkexecutiveadvisory.com/rural-health-care-crisis)
+- [A software outage paused mental health care. Is your recovery plan tested?](https://bkexecutiveadvisory.com/advancedmd-outage-behavioral-health)
+- [Medicaid work rules start January 1. What home care owners should do now.](https://bkexecutiveadvisory.com/medicaid-work-requirements-home-care)
+- [The VA is raising home care rates on January 1. Check your contract before you spend it.](https://bkexecutiveadvisory.com/va-home-care-rates-2027)
+- [Over a Billion Minds, Too Few Hands: The Mental Health Gap From the World to Tennessee, and How Leaders Can Close It](https://bkexecutiveadvisory.com/mental-health-gap)
+- [California's home care money got frozen. How long could you make payroll?](https://bkexecutiveadvisory.com/california-home-care-medicaid-freeze)
 
-These resources will be identified as original frameworks, illustrative examples, or documented professional work, as appropriate. Confidential employer, customer, and client information will not be published.
+All articles are also in the [articles folder](articles/README.md). Confidential employer, customer, and client information is not published.
 
 ---
 
@@ -255,4 +260,4 @@ I welcome professional conversations involving executive leadership, healthcare 
 
 **Bhavani Kumar Muvvala (BK)**
 
-*Executive Leader | Healthcare Operations | Enterprise Transformation | Technology & AI-Enabled Business Improvement*
+*Healthcare Operations & IT Program Leader | Home Care, HCBS/LTSS | ITIL | AI-Assisted Business Analysis*
